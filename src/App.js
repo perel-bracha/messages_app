@@ -98,12 +98,5 @@ const Layout = () => {
     </>
   );
 };
-const NotFound = () => {
-  return (
-    <div style={{ textAlign: "center", marginTop: "2rem" }}>
-      <h1>404</h1>
-      <p>הדף שחיפשת לא נמצא</p>
-    </div>
-  );
-};
+
 export default App;
