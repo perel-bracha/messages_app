@@ -89,9 +89,9 @@ const AddMessage = () => {
     setFormData({ ...formData, [name]: value });
     if (name === "study_year_id") {
       if (value === 3) setFormData((prev) => ({ ...prev, background_id: "2" }));
-      else if (value == 2)
+      else if (value === 2)
         setFormData((prev) => ({ ...prev, background_id: "1" }));
-      else if (value === 4 || value == 1)
+      else if (value === 4 || value === 1)
         setFormData((prev) => ({ ...prev, background_id: "3" }));
     }
   };
