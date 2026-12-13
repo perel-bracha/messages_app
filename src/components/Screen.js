@@ -165,7 +165,7 @@ function OneImage({ msg }) {
 function OnePDF({ msg }) {
   console.log(msg.image_url, `pdf`);
 
-  return <iframe className="message-card-pdf" src={msg.image_url}></iframe>;
+  return <iframe className="message-card-pdf" src={msg.image_url} title="PDF document"></iframe>;
 }
 function OneMessage({ msg }) {
   const textRef = useRef();
