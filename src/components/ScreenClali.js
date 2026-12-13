@@ -254,7 +254,7 @@ export function RotatingMessages({ major_id, interval = 8000, socket }) {
       }, interval);
       return () => clearInterval(rotate);
     }
-  }, [displayMode, messages, intervalValue]);
+  }, [displayMode, messages, intervalValue, interval]);
 
   // 5. השגת הנתונים להצגה בהתאם למצב
   let itemsToDisplay = [];
